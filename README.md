@@ -1,16 +1,22 @@
-## Hi there 👋
+# Howdy, I'm TravisMiller58869 🍃
 
-<!--
-**TravisMiller58869/TravisMiller58869** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+DevOps engineer · Exploring AI/ML
 
-Here are some ideas to get you started:
+> Hello world! I'm a self-taught programmer who enjoys dogs. Writes C++ & Python. Speaks Catalan. Prototyping little ideas. 📷 🚀
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 📚 Learning Zig and Scala
+- 📍 Around Munich
+- `PHP`
+- `Elixir`
+- `Swift & iOS`
+- `HTML & CSS`
+- `Kotlin & Android`
+- `Haskell`
+- CSS
+- self-hosting
+- Into baking bread
+- A firm believer in good documentation
+- 🌱 Learning Mandarin and Portuguese
+- 💬 Ask me about self-hosting
+- 🔭 Currently building a data pipeline
+- 🗣️ Korean & Malay speaker
